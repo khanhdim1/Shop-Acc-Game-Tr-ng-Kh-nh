@@ -1,0 +1,14 @@
+<header style="background:#222;color:#fff;padding:12px;text-align:center;">
+  <h1><a href="/" style="color:white;text-decoration:none;">Shop Bán Acc Trùng Khánh</a></h1>
+  <nav>
+    <a href="/" style="color:#ddd;margin-right:10px;">Trang chủ</a>
+    <% if (!user) { %>
+      <a href="/login" style="color:#ddd;margin-right:10px;">Đăng nhập</a>
+      <a href="/register" style="color:#ddd;">Đăng ký</a>
+    <% } else { %>
+      <span style="color:#fff;margin-right:10px;">Hi, <%= user.username %></span>
+      <a href="/orders" style="color:#ddd;margin-right:10px;">Đơn hàng</a>
+      <a href="/logout" style="color:#ddd;">Đăng xuất</a>
+    <% } %>
+  </nav>
+</header>

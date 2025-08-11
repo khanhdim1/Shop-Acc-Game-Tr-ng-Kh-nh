@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5; color:#222; }
+.container { max-width:1000px; margin:20px auto; padding:12px; }
+.products { display:flex; gap:12px; flex-wrap:wrap; }
+.card { background:#fff; padding:12px; border-radius:6px; width:300px; box-shadow:0 2px 6px rgba(0,0,0,0.06); }
+.btn { display:inline-block; background:#28a745; color:#fff; padding:8px 12px; border-radius:6px; text-decoration:none; border:none; cursor:pointer; }
+.error { background:#ffdede; padding:8px; border:1px solid #ff9a9a; margin-bottom:10px; }
+table.orders { width:100%; border-collapse:collapse; }
+table.orders th, table.orders td { padding:8px; border:1px solid #ddd; text-align:left; }
